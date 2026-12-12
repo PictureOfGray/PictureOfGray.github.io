@@ -1429,7 +1429,7 @@
     },
     {
         "Unit": "LRM Carrier",
-        "Variant": "3055 Upgrade",
+        "Variant": "Upgrade",
         "PV": 432,
         "Size": 3,
         "TMM": 0,

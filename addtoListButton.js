@@ -36,10 +36,12 @@ function addUnitJSON(index) {
             // and add its entry to the LocalStorage
             addedUnits.push(unitStats[i]);
             localStorage.setItem("addedUnits", JSON.stringify(addedUnits));
-            console.log("Unit added to localStorage!");
+            console.log(unitName + " added to localStorage!");
             return;
         }
     }
 
     console.log("No match found");
+    console.log(unitName);
+    console.log(variant);
 }
